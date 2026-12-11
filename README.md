@@ -1,31 +1,29 @@
-# Java Programming Solutions
+# Student Management System (Core Java)
 
-A collection of sample Java programs covering programming fundamentals, strings, arrays, searching, and object-oriented programming.
+A menu-driven console application for managing student records.
 
-## Topics
+## Features
+- Add, display, search, update and delete student records
+- Prevent duplicate student IDs
+- Validate student details and marks (0–100)
 
-1. Even or odd number
-2. Prime number check
-3. Reverse a string
-4. String palindrome check
-5. Sort an array
-6. Find the largest element in an array
-7. Linear search
-8. Class and object demonstration
+## Concepts
+Classes, objects, encapsulation, constructors, getters/setters, ArrayList,
+loops, methods, conditionals and exception handling.
 
-## How to run
+## Project structure
+- `src/Main.java` – menu and user interaction
+- `src/Student.java` – student data model
+- `src/StudentManager.java` – record management operations
 
-Install a Java Development Kit (JDK), open a terminal in this folder, and compile/run a program.
-
-Example:
+## Run
+Requires JDK 8 or later. From the project folder:
 
 ```bash
-javac EvenOdd.java
-java EvenOdd
+javac src/*.java
+java -cp src Main
 ```
 
-Each program is independent. Compile the `.java` file whose name matches the public class.
-
 ## Note
-
-These are sample practice solutions. Review, test, and understand each program before using this repository as part of an application submission. Add your own tested solutions and improvements as you develop them.
+This version stores records in memory only; records are cleared when the program exits.
+Please run, understand and customize the project before submitting it as your own work.
